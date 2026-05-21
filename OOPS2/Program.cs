@@ -19,7 +19,7 @@ namespace OOPS2
         {
             Console.WriteLine("student id is:" + sid);
             Console.WriteLine("student name is:" + sname);
-            Console.WriteLine("-----New changes made ------");
+            Console.WriteLine("-----New changes made  ------");
         }
     }
 
