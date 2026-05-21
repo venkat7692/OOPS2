@@ -17,9 +17,9 @@ namespace OOPS2
         }
         public void Display()
         {
-            Console.WriteLine("student id is:" + sid);
-            Console.WriteLine("student name is:" + sname);
-            Console.WriteLine("-----------");
+            //Console.WriteLine("student id is:" + sid);
+            //Console.WriteLine("student name is:" + sname);
+            //Console.WriteLine("-----------");
         }
     }
 
